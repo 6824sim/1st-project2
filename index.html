@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Mon premier site</title>
+
+<style>
+body {
+background-color: lightblue;
+font-family: Arial;
+text-align: center;
+}
+
+button {
+background-color: orange;
+padding: 10px;
+font-size: 18px;
+margin: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Mon premier site web</h1>
+
+<p>Bienvenue sur mon site !</p>
+
+<button onclick="changerCouleur()">Changer la couleur</button>
+
+<h2>Jeu du clic</h2>
+
+<p id="score">Score: 0</p>
+
+<button onclick="jouer()">Clique vite !</button>
+
+<script>
+
+function changerCouleur() {
+document.body.style.backgroundColor = "lightgreen";
+}
+
+let score = 0;
+
+function jouer() {
+score = score + 1;
+document.getElementById("score").innerHTML = "Score: " + score;
+}
+
+</script>
+
+</body>
+
+</html>
